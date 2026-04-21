@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EcoBiodegradables — Productos sostenibles que cuidan el planeta. Soluciones biodegradables para empresas y hogares." />
+  <title>EcoBiodegradables | Soluciones Sostenibles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="logo-leaf">🌿</span>
+        <span>Eco<strong>Biodegradables</strong></span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#productos">Productos</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#testimonio">Testimonios</a>
+        <a href="#contacto" class="btn btn--nav">Contáctanos</a>
+      </nav>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg">
+      <div class="hero__blob hero__blob--1"></div>
+      <div class="hero__blob hero__blob--2"></div>
+      <div class="hero__particles" id="particles"></div>
+    </div>
+    <div class="container hero__inner">
+      <div class="hero__content reveal">
+        <span class="badge">🌍 Comprometidos con el planeta</span>
+        <h1 class="hero__title">
+          El futuro es<br />
+          <em>biodegradable</em>
+        </h1>
+        <p class="hero__desc">
+          Proveemos soluciones sostenibles de alta calidad para empresas y hogares que quieren hacer la diferencia. Sin comprometer el rendimiento, sin comprometer el planeta.
+        </p>
+        <div class="hero__actions">
+          <a href="#productos" class="btn btn--primary">Ver Productos</a>
+          <a href="#nosotros" class="btn btn--ghost">Conocer más</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__num" data-target="500">0</span><span>+</span>
+            <span class="stat__label">Clientes</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num" data-target="100">0</span><span>%</span>
+            <span class="stat__label">Biodegradable</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num" data-target="12">0</span><span>k+</span>
+            <span class="stat__label">Kg CO₂ ahorrados</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual reveal reveal--right">
+        <div class="hero__card hero__card--main">
+          <div class="eco-circle">
+            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="90" fill="#D8F3DC" />
+              <path d="M100 40 C60 60 40 100 60 140 C80 160 120 160 140 140 C160 100 140 60 100 40Z" fill="#52B788" opacity="0.6"/>
+              <path d="M100 55 C75 75 65 105 80 135 C90 150 110 150 120 135 C135 105 125 75 100 55Z" fill="#40916C"/>
+              <circle cx="100" cy="100" r="20" fill="#1B4332"/>
+              <path d="M100 80 L100 120 M80 100 L120 100" stroke="#D8F3DC" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="hero__card__label">Certificado Eco</p>
+        </div>
+        <div class="hero__card hero__card--float hero__card--a">
+          <span class="card__icon">♻️</span>
+          <div>
+            <p class="card__title">100% Reciclable</p>
+            <p class="card__sub">Sin microplásticos</p>
+          </div>
+        </div>
+        <div class="hero__card hero__card--float hero__card--b">
+          <span class="card__icon">🌱</span>
+          <div>
+            <p class="card__title">Origen Natural</p>
+            <p class="card__sub">Materia prima renovable</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#FFFFFF"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- LOGOS BAND -->
+  <section class="logos-band">
+    <div class="container">
+      <p class="logos-band__label">Con la confianza de</p>
+      <div class="logos-band__track">
+        <div class="logos-band__inner">
+          <span class="logo-pill">EcoMart</span>
+          <span class="logo-pill">GreenLife</span>
+          <span class="logo-pill">NaturaPack</span>
+          <span class="logo-pill">BioRetail</span>
+          <span class="logo-pill">SustainCo</span>
+          <span class="logo-pill">TerraShop</span>
+          <!-- duplicate for infinite scroll -->
+          <span class="logo-pill">EcoMart</span>
+          <span class="logo-pill">GreenLife</span>
+          <span class="logo-pill">NaturaPack</span>
+          <span class="logo-pill">BioRetail</span>
+          <span class="logo-pill">SustainCo</span>
+          <span class="logo-pill">TerraShop</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="about section" id="nosotros">
+    <div class="container about__inner">
+      <div class="about__visual reveal">
+        <div class="about__img-wrap">
+          <div class="about__img-placeholder">
+            <div class="img-ph__icon">🌿</div>
+            <div class="img-ph__rings">
+              <div class="ring ring--1"></div>
+              <div class="ring ring--2"></div>
+              <div class="ring ring--3"></div>
+            </div>
+          </div>
+          <div class="about__badge">
+            <span class="badge__num">10</span>
+            <span class="badge__text">años de experiencia</span>
+          </div>
+        </div>
+      </div>
+      <div class="about__content reveal reveal--right">
+        <span class="section-tag">Nuestra historia</span>
+        <h2 class="section-title">Nacimos para proteger <em>lo que más importa</em></h2>
+        <p>
+          EcoBiodegradables nació de una convicción simple: que los negocios pueden prosperar sin dañar el planeta. Desde 2014, desarrollamos y distribuimos productos 100% biodegradables que reemplazan los plásticos de un solo uso en empresas de toda la región.
+        </p>
+        <p>
+          Cada producto que fabricamos está diseñado para desintegrarse naturalmente, sin dejar residuos tóxicos, sin contaminar suelos ni ríos. Porque creemos que la sostenibilidad no es un lujo, es una responsabilidad.
+        </p>
+        <ul class="about__checks">
+          <li><span class="check">✓</span> Certificación ISO 14001 Ambiental</li>
+          <li><span class="check">✓</span> Materias primas de origen renovable</li>
+          <li><span class="check">✓</span> Proceso de producción carbono neutro</li>
+          <li><span class="check">✓</span> Aliado de la economía circular</li>
+        </ul>
+        <a href="#contacto" class="btn btn--primary">Trabaja con nosotros</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section class="products section section--alt" id="productos">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Catálogo</span>
+        <h2 class="section-title">Nuestros <em>Productos</em></h2>
+        <p class="section-desc">Soluciones biodegradables para cada necesidad. Sin plástico, sin compromisos.</p>
+      </div>
+      <div class="products__grid">
+
+        <article class="product-card reveal">
+          <div class="product-card__img product-card__img--1">
+            <span class="product-card__emoji">🥤</span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Bebidas</span>
+            <h3>Vasos & Popotes</h3>
+            <p>Elaborados con fibra de caña de azúcar y PLA vegetal. Resistentes al calor y 100% compostables.</p>
+            <a href="#contacto" class="product-card__link">Cotizar →</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-card__img product-card__img--2">
+            <span class="product-card__emoji">🛍️</span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Empaques</span>
+            <h3>Bolsas Biodegradables</h3>
+            <p>Sustituto directo de las bolsas plásticas. Se degradan en menos de 180 días en condiciones normales.</p>
+            <a href="#contacto" class="product-card__link">Cotizar →</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-card__img product-card__img--3">
+            <span class="product-card__emoji">🍽️</span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Alimentos</span>
+            <h3>Platos & Cubiertos</h3>
+            <p>Fabricados con bagazo de caña y bambú. Soportan alimentos calientes, fríos y líquidos sin deformarse.</p>
+            <a href="#contacto" class="product-card__link">Cotizar →</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-card__img product-card__img--4">
+            <span class="product-card__emoji">📦</span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Logística</span>
+            <h3>Cajas & Contenedores</h3>
+            <p>Packaging para e-commerce y delivery. Resistentes, apilables y con branding personalizado disponible.</p>
+            <a href="#contacto" class="product-card__link">Cotizar →</a>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-card__img product-card__img--5">
+            <span class="product-card__emoji">🧴</span>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Higiene</span>
+            <h3>Envases Cosméticos</h3>
+            <p>Frascos y tubos elaborados con biopolímeros. Perfectos para marcas de belleza consciente.</p>
+            <a href="#contacto" class="product-card__link">Cotizar →</a>
+          </div>
+        </article>
+
+        <article class="product-card product-card--cta reveal">
+          <div class="product-card__cta-content">
+            <span class="cta-card__emoji">💬</span>
+            <h3>¿No encuentras lo que buscas?</h3>
+            <p>Diseñamos soluciones a medida para tu industria y volumen.</p>
+            <a href="#contacto" class="btn btn--primary btn--sm">Contactar ahora</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section class="benefits section" id="beneficios">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">¿Por qué elegirnos?</span>
+        <h2 class="section-title">Beneficios que <em>marcan la diferencia</em></h2>
+      </div>
+      <div class="benefits__grid">
+
+        <div class="benefit-item reveal">
+          <div class="benefit-item__icon">🌱</div>
+          <h3>Cero huella tóxica</h3>
+          <p>Nuestros materiales no generan microplásticos ni sustancias nocivas al degradarse.</p>
+        </div>
+
+        <div class="benefit-item reveal">
+          <div class="benefit-item__icon">⚡</div>
+          <h3>Entregas rápidas</h3>
+          <p>Stock disponible para pedidos desde 100 unidades. Envíos a todo el país en 48 hrs.</p>
+        </div>
+
+        <div class="benefit-item reveal">
+          <div class="benefit-item__icon">🎨</div>
+          <h3>Personalización total</h3>
+          <p>Tu logo, tus colores, tu marca. Branding ecológico que conecta con el consumidor moderno.</p>
+        </div>
+
+        <div class="benefit-item reveal">
+          <div class="benefit-item__icon">💰</div>
+          <h3>Precios competitivos</h3>
+          <p>La sostenibilidad no tiene que ser cara. Tenemos precios que compiten con el plástico convencional.</p>
+        </div>
+
+        <div class="benefit-item reveal">
+          <div class="benefit-item__icon">📜</div>
+          <h3>Certificaciones</h3>
+          <p>Productos con aval de organismos internacionales. Documentación lista para auditorías y licitaciones.</p>
+        </div>
+
+        <div class="benefit-item reveal">
+          <div class="benefit-item__icon">🤝</div>
+          <h3>Asesoría incluida</h3>
+          <p>Te ayudamos a encontrar la solución ideal y a comunicar tu compromiso ambiental a tus clientes.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACTO -->
+  <section class="impact">
+    <div class="container impact__inner">
+      <div class="impact__content reveal">
+        <span class="section-tag section-tag--light">Nuestro impacto</span>
+        <h2 class="section-title section-title--light">Cada compra cuenta.<br /><em>Juntos hacemos más.</em></h2>
+        <p>En 2025 evitamos que más de 12 toneladas de plástico llegaran al océano, gracias a nuestros clientes y aliados.</p>
+        <a href="#contacto" class="btn btn--white">Únete al movimiento</a>
+      </div>
+      <div class="impact__numbers reveal reveal--right">
+        <div class="impact-stat">
+          <span class="impact-stat__num" data-target="12">0</span><span class="impact-stat__unit">T</span>
+          <p>Plástico evitado (toneladas)</p>
+        </div>
+        <div class="impact-stat">
+          <span class="impact-stat__num" data-target="500">0</span><span class="impact-stat__unit">+</span>
+          <p>Empresas aliadas</p>
+        </div>
+        <div class="impact-stat">
+          <span class="impact-stat__num" data-target="30">0</span><span class="impact-stat__unit">%</span>
+          <p>Menos emisiones vs. plástico</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="testimonials section section--alt" id="testimonio">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Testimonios</span>
+        <h2 class="section-title">Lo que dicen <em>nuestros clientes</em></h2>
+      </div>
+      <div class="testimonials__grid">
+
+        <article class="testimonial reveal">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">"Cambiamos toda nuestra operación de delivery a productos EcoBiodegradables. Nuestros clientes lo notaron y nuestra imagen de marca mejoró enormemente."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">MR</div>
+            <div>
+              <strong>María Rodríguez</strong>
+              <span>CEO, FoodBox México</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial reveal">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">"Excelente calidad y atención personalizada. Los platos de bagazo soportan perfectamente nuestros platillos y los precios son muy razonables."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar" style="background:#74C69D;">JL</div>
+            <div>
+              <strong>Jorge Leal</strong>
+              <span>Director, Cadena Restaurantes NaturCook</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial reveal">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">"Implementamos sus bolsas en todas nuestras tiendas y cumplimos con la regulación de plásticos sin afectar la experiencia de compra. ¡Increíble!"</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar" style="background:#B7E4C7;">AP</div>
+            <div>
+              <strong>Ana Pérez</strong>
+              <span>Gerente de Sustentabilidad, GreenStore</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact section" id="contacto">
+    <div class="container contact__inner">
+      <div class="contact__info reveal">
+        <span class="section-tag">Contacto</span>
+        <h2 class="section-title">Hablemos de <em>tu proyecto</em></h2>
+        <p>¿Listo para dar el paso hacia la sostenibilidad? Cuéntanos qué necesitas y te preparamos una propuesta sin costo.</p>
+        <ul class="contact__details">
+          <li><span class="contact__icon">📧</span> hola@ecobiodegradables.com</li>
+          <li><span class="contact__icon">📞</span> +52 (55) 1234-5678</li>
+          <li><span class="contact__icon">📍</span> Ciudad de México, México</li>
+          <li><span class="contact__icon">🕐</span> Lunes–Viernes, 9am–6pm</li>
+        </ul>
+        <div class="contact__social">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+      <form class="contact__form reveal reveal--right" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+          </div>
+          <div class="form-group">
+            <label for="empresa">Empresa</label>
+            <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu empresa" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tu@empresa.com" required />
+        </div>
+        <div class="form-group">
+          <label for="producto">Producto de interés</label>
+          <select id="producto" name="producto">
+            <option value="">Selecciona un producto...</option>
+            <option>Vasos & Popotes</option>
+            <option>Bolsas Biodegradables</option>
+            <option>Platos & Cubiertos</option>
+            <option>Cajas & Contenedores</option>
+            <option>Envases Cosméticos</option>
+            <option>Otro / Personalizado</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu proyecto, volumen estimado, etc."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Enviar mensaje 🌿</button>
+        <p class="form-note">Respondemos en menos de 24 horas hábiles.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo">
+          <span class="logo-leaf">🌿</span>
+          <span>Eco<strong>Biodegradables</strong></span>
+        </a>
+        <p>Transformando la industria, un producto biodegradable a la vez.</p>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>Empresa</h4>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#beneficios">Beneficios</a>
+          <a href="#testimonio">Testimonios</a>
+        </div>
+        <div class="footer__col">
+          <h4>Productos</h4>
+          <a href="#productos">Vasos & Popotes</a>
+          <a href="#productos">Bolsas</a>
+          <a href="#productos">Platos & Cubiertos</a>
+          <a href="#productos">Empaques</a>
+        </div>
+        <div class="footer__col">
+          <h4>Contacto</h4>
+          <a href="mailto:hola@ecobiodegradables.com">hola@ecobiodegradables.com</a>
+          <a href="tel:+525512345678">+52 (55) 1234-5678</a>
+          <a href="#contacto">Cotizar</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© 2025 EcoBiodegradables. Todos los derechos reservados.</p>
+        <p>Hecho con 💚 por el planeta</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
